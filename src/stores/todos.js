@@ -1,9 +1,7 @@
 import { useStorage } from '@vueuse/core'
 import { defineStore } from 'pinia'
 
-export const useTodosStore = defineStore({
-    id: 'todos',
-
+export const useTodosStore = defineStore('todos', {
     state: () => ({
         list: useStorage('list', [ ])
     }),
