@@ -7,6 +7,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vitejs.dev/config/
 export default defineConfig({
+    base: '/todox/',
     plugins: [
         vue(),
         VitePWA({
@@ -20,7 +21,7 @@ export default defineConfig({
                 short_name: 'Todox',
                 description: 'Simple todo app',
                 theme_color: '#ffffff',
-                start_url: "/",
+                start_url: "./",
                 icons: [
                     {
                         src: 'favicons/android-chrome-192x192.png',
